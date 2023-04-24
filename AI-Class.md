@@ -1,4 +1,4 @@
-``class Player(pygame.sprite.Sprite):
+`class Player(pygame.sprite.Sprite):
     def __init__(self, x, y, size, name):
         super().__init__()
         self.name = name
@@ -70,4 +70,4 @@ def update_scoreboard(player, ai_players, font, screen, game_time):
         points_text = font.render(f"{i}. {player_name}: {sorted_player.points}", True, BLACK)
         points_rect = points_text.get_rect(topleft=(10, player_points_rect.bottom + 40 * i))
         points_rect.right = screen_width - 10
-        screen.blit(points_text, points_rect)``
+        screen.blit(points_text, points_rect)`
